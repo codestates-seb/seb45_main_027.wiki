@@ -4,7 +4,7 @@
   <li> <a href="https://docs.google.com/spreadsheets/d/1Cq4gmcb3omQu3MQUWMOc1XeIsJIoR1QVwar9BUNeyKY/edit?usp=sharing"> 📚 사용자 요구사항 정의서 </a> </li>
   <li> <a href="https://docs.google.com/spreadsheets/d/13aEWm6ivfhtiLjdQsT6h7vzbVAprHeEO2y9OVaC-GpQ/edit?usp=sharing"> 📘 테이블 명세 </a> </li>
   <li> <a href="https://www.figma.com/proto/3MSu8itfdIAVpbBeKsLjdY/%EC%82%90%EC%82%90?page-id=0%3A1&type=design&node-id=52-626&viewport=573%2C274%2C0.07&t=5w28TYvtESAxiFyX-1&scaling=min-zoom&starting-point-node-id=52%3A626&show-proto-sidebar=1&mode=design"> 📙 화면 정의서 (Figma) </a> </li>
-  <li> <a href=""> 📗 User Flow </a> </li>
+  <li> <a href="https://www.figma.com/file/ccPMHNAJGxBvzXw5efDpHd/%5B%EC%82%90%EC%82%90%5D-User-Flow?type=whiteboard&node-id=0%3A1&t=TDKMpEfcYube2vXF-1"> 📗 User Flow </a> </li>
 </ul>
 
 <h1> ☕Ground Rule </h1>
